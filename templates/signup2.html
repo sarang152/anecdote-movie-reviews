@@ -1,0 +1,33 @@
+<html>
+<head>
+    <title>Create Account - ANECDOTE</title>
+    <style>
+        body { background-color: black; color: white; text-align: center; font-family: Arial; }
+        .title { font-size: 40px; margin-top: 50px; }
+        input { margin: 10px; padding: 10px; width: 250px; border-radius: 5px; border: 1px solid #ccc; }
+        /* Style matches your login buttons */
+        .btn { cursor: pointer; background-color: #333; color: white; border: 1px solid white; font-weight: bold; }
+        .btn:hover { background-color: #444; }
+        a { color: cyan; text-decoration: none; }
+    </style>
+</head>
+<body>
+    <p class="title"><b>Create Account</b></p>
+    
+    <form action="/signup" method="POST">
+        <p>Username</p>
+        <input type="text" name="u_name" placeholder="Choose a username" required>
+        
+        <p>Email Address</p>
+        <input type="email" name="u_email" placeholder="example@mail.com" required>
+        
+        <p>Password</p>
+        <input type="password" name="u_pw" placeholder="Create a password" required>
+        
+        <br><br>
+        <input type="submit" value="Create Account" class="btn">
+    </form>
+    
+    <p>Already have an account? <a href="/login_page">Log In</a></p>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<html>
+<head>
+    <title>ANECDOTE - Home</title>
+    <style>
+        /* Based on styles from New Text Document.txt */
+        body { 
+            background-color: black; 
+            color: white; 
+            text-align: center; 
+            font-family: Arial, sans-serif; 
+            margin: 0;
+        }
+        .user-bar { 
+            text-align: right; 
+            padding: 15px 30px; 
+            background: #111; 
+            border-bottom: 1px solid #333;
+        }
+        .header { 
+            font-size: 40px; 
+            padding: 80px 0 40px 0; 
+            font-weight: bold;
+        }
+        .button-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+        }
+        /* Buttons styled exactly like login_page */
+        .btn { 
+            display: inline-block;
+            cursor: pointer; 
+            background-color: #333; 
+            color: white; 
+            border: 1px solid white; 
+            padding: 10px; 
+            width: 250px; 
+            text-decoration: none;
+            font-size: 14px;
+        }
+        .btn:hover {
+            background-color: #444;
+        }
+        .logout-link {
+            color: cyan; /* Matches the link style in New Text Document.txt */
+            text-decoration: none;
+            margin-left: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="user-bar">
+        Welcome, <b>{{ session['username'] }}</b> 
+        <a href="/logout" class="logout-link">Logout</a>
+    </div>
+
+    <p class="header"><b>ANECDOTE</b></p>
+
+    <div class="button-container">
+        <a href="/share" class="btn">Share a movie review</a>
+
+        <a href="/explore" class="btn">Recent recommendations</a>
+    </div>
+</body>
+</html>

@@ -1,0 +1,20 @@
+<html>
+<head>
+    <title>ANECDOTE - Login</title>
+    <style>
+        body { background-color: black; color: white; font-family: Arial; text-align: center; padding-top: 100px; }
+        input { margin: 10px; padding: 10px; width: 250px; }
+        .btn { background-color: #00d4ff; color: black; font-weight: bold; cursor: pointer; }
+        a { color: #00d4ff; text-decoration: none; }
+    </style>
+</head>
+<body>
+    <h1>ANECDOTE Login</h1>
+    <form action="/login" method="POST">
+        <input type="email" name="l_email" placeholder="Email" required><br>
+        <input type="password" name="l_pw" placeholder="Password" required><br>
+        <input type="submit" value="Login" class="btn">
+    </form>
+    <p>New user? <a href="/signup_page">Create an account here</a></p>
+</body>
+</html>

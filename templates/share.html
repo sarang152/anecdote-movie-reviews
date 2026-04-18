@@ -1,0 +1,33 @@
+<html>
+<head>
+    <title>Share Review - ANECDOTE</title>
+    <style>
+        body { background-color: black; color: white; font-family: Arial; text-align: center; }
+        .form-container { width: 40%; margin: auto; padding: 50px; border: 1px solid white; margin-top: 50px; }
+        input, textarea { width: 100%; margin: 10px 0; padding: 10px; border-radius: 5px; border: 1px solid #ccc; }
+        .post-btn { background: #00d4ff; cursor: pointer; font-weight: bold; border: none; color: black; }
+        .post-btn:hover { background: #008fb3; }
+        a { color: #00d4ff; text-decoration: none; }
+    </style>
+</head>
+<body>
+    <div class="form-container">
+        <h3>Share a Movie Review</h3>
+        <form action="/add_review" method="POST">
+            <p>Movie Name</p>
+            <input type="text" name="m_name" placeholder="Enter movie title" required>
+            
+            <p>Rating (1-5)</p>
+            <input type="number" name="m_rating" min="1" max="5" placeholder="Rate 1 to 5" required>
+            
+            <p>Your Review</p>
+            <textarea name="m_review" rows="5" placeholder="What did you think?" required></textarea>
+            
+            <br><br>
+            <input type="submit" value="Post Review" class="post-btn">
+        </form>
+        <br>
+        <a href="/">← Back to Home</a>
+    </div>
+</body>
+</html>
